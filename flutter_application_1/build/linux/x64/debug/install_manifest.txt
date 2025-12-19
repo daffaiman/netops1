@@ -1,0 +1,17 @@
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/flutter_application_1
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/data/icudtl.dat
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/lib/libfile_selector_linux_plugin.so
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/lib/libsqlite3.x64.linux.so
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin.json
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/data/flutter_assets/kernel_blob.bin
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/data/flutter_assets/shaders/stretch_effect.frag
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/data/flutter_assets/assets/images/puskonet.png
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/data/flutter_assets/FontManifest.json
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/data/flutter_assets/version.json
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/data/flutter_assets/NativeAssetsManifest.json
+/home/daffaiman/Project/NetOps/flutter_application_1/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES

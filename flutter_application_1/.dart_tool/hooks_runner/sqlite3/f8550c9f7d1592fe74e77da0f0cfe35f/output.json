@@ -1,0 +1,17 @@
+{
+  "assets": [
+    {
+      "encoding": {
+        "file": "/home/daffaiman/Project/NetOps/flutter_application_1/.dart_tool/hooks_runner/shared/sqlite3/build/download-3fe583b/libsqlite3.x64.linux.so",
+        "id": "package:sqlite3/src/ffi/libsqlite3.g.dart",
+        "link_mode": {
+          "type": "dynamic_loading_bundle"
+        }
+      },
+      "type": "code_assets/code"
+    }
+  ],
+  "assets_for_linking": {},
+  "status": "success",
+  "timestamp": "2025-12-13 10:37:30.000"
+}

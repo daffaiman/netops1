@@ -1,0 +1,26 @@
+{
+  "assets": {},
+  "config": {
+    "build_asset_types": [
+      "code_assets/code"
+    ],
+    "extensions": {
+      "code_assets": {
+        "c_compiler": {
+          "ar": "/usr/lib/llvm-14/bin/llvm-ar",
+          "cc": "/usr/lib/llvm-14/bin/clang",
+          "ld": "/usr/lib/llvm-14/bin/ld"
+        },
+        "link_mode_preference": "dynamic",
+        "target_architecture": "x64",
+        "target_os": "linux"
+      }
+    },
+    "linking_enabled": false
+  },
+  "out_dir_shared": "/home/daffaiman/Project/NetOps/flutter_application_1/.dart_tool/hooks_runner/shared/sqlite3/build/",
+  "out_file": "/home/daffaiman/Project/NetOps/flutter_application_1/.dart_tool/hooks_runner/sqlite3/f8550c9f7d1592fe74e77da0f0cfe35f/output.json",
+  "package_name": "sqlite3",
+  "package_root": "/home/daffaiman/.pub-cache/hosted/pub.dev/sqlite3-3.1.0/",
+  "user_defines": {}
+}
